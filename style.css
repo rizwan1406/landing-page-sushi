@@ -1,0 +1,49 @@
+:root {
+    --primary: #2c3e50;
+    --accent: #e74c3c;
+    --light: #ecf0f1;
+    --dark: #1a1a1a;
+}
+
+/* TEMA STEAKHOUSE */
+body.steakhouse { --primary: #1a0a0a; --accent: #960018; --font-main: 'Playfair Display'; }
+body.steakhouse .hero { background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1546241072-48010ad2862c?auto=format&fit=crop&w=1350&q=80'); }
+
+/* TEMA BAKERY */
+body.bakery { --primary: #f8edeb; --accent: #fcd5ce; --font-main: 'Dancing Script'; color: #6d5959; }
+body.bakery .hero { background-image: linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.5)), url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1350&q=80'); }
+body.bakery .btn { color: #333; }
+
+/* TEMA SUSHI */
+body.sushi { --primary: #ffffff; --accent: #d00000; --dark: #000; font-family: 'Poppins', sans-serif; }
+body.sushi .hero { background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1350&q=80'); }
+
+/* Tambahkan selector tema lainnya (diet-plan, juice, etc) sesuai pola di atas */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Poppins', sans-serif; background-color: var(--primary); color: var(--light); transition: 0.5s; }
+
+nav { display: flex; justify-content: space-between; padding: 20px 8%; position: absolute; width: 100%; z-index: 10; }
+.logo span { color: var(--accent); }
+.nav-links { display: flex; list-style: none; }
+.nav-links li { margin-left: 20px; }
+.nav-links a { text-decoration: none; color: white; font-weight: bold; }
+
+.hero { height: 100vh; background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; text-align: center; }
+.hero-content h1 { font-family: var(--font-main), serif; font-size: 4rem; margin-bottom: 10px; }
+
+.btn { padding: 15px 30px; background: var(--accent); color: white; text-decoration: none; border-radius: 5px; display: inline-block; margin-top: 20px; font-weight: bold; }
+
+.content-section { padding: 80px 8%; text-align: center; background: white; color: #333; }
+.grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 40px; }
+
+.card { padding: 20px; border: 1px solid #ddd; border-radius: 10px; }
+.card img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; }
+
+.action-section { padding: 80px 8%; background: var(--dark); }
+.action-card { background: white; color: #333; padding: 40px; border-radius: 15px; max-width: 600px; margin: 0 auto; text-align: center; }
+
+/* Table Style for Diet Plan */
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+th { background-color: var(--accent); color: white; }
